@@ -1,0 +1,1 @@
+option('be-nice', type : 'boolean', value : false, description: 'Be nice when greeting someone!')
